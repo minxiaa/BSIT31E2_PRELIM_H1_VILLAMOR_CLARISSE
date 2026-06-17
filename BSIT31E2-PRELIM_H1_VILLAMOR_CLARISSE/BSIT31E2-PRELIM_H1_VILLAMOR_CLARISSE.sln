@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BSIT31E2-PRELIM_H1_VILLAMOR_CLARISSE", "BSIT31E2-PRELIM_H1_VILLAMOR_CLARISSE\BSIT31E2-PRELIM_H1_VILLAMOR_CLARISSE.csproj", "{C9909BB3-1051-42F2-BBF7-138B2213A851}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9909BB3-1051-42F2-BBF7-138B2213A851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9909BB3-1051-42F2-BBF7-138B2213A851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9909BB3-1051-42F2-BBF7-138B2213A851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9909BB3-1051-42F2-BBF7-138B2213A851}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D754A27-1038-49A4-B7A9-188450B6E75C}
+	EndGlobalSection
+EndGlobal
